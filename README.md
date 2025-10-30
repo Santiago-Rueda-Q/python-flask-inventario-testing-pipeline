@@ -89,14 +89,19 @@ make load        # Locust
 
 ## Imagenes funcionales de los EndPoints
 - **Insertar Producto**
+  
 ![alt text](image-3.png)
 - **Listar los productos**
+  
 ![alt text](image-4.png)
 - **Actualizar stock**
+  
 ![alt text](image-5.png)
 - **Eliminar**
+  
 ![alt text](image-6.png)
 
 ## Imagenes DE Web puerto [5000](http://127.0.0.1:5000/)
 - **Puerto en local**
+  
 ![alt text](image-7.png)
